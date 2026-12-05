@@ -8,12 +8,16 @@
   <link rel="canonical" href="https://edgeandpower-alt.github.io/kr-smart-calc/">
   <link rel="icon" type="image/png" href="assets/store_avatar.png">
   <link rel="stylesheet" href="styles.css">
+  <script>(function(){const t=localStorage.getItem('sc_theme')||'light';if(t==='light')document.documentElement.setAttribute('data-theme','light');window.toggleTheme=function(){const cur=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';if(cur==='light')document.documentElement.setAttribute('data-theme','light');else document.documentElement.removeAttribute('data-theme');localStorage.setItem('sc_theme',cur);const b=document.getElementById('themeBtn');if(b)b.textContent=cur==='light'?'🌙 Dark':'☀️ Light';};window.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('themeBtn');if(b)b.textContent=(document.documentElement.getAttribute('data-theme')==='light')?'🌙 Dark':'☀️ Light';});})();</script>
 </head>
 <body>
   <div class="container">
     <header class="nav">
       <span class="brand"><img src="assets/store_avatar.png" alt="Logo" style="width:34px;height:34px;border-radius:8px;">스마트정산 연구소</span>
-      <span style="color:var(--muted);font-size:0.88rem;">3 종의 무료 계산기 가동 중</span>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button id="themeBtn" class="theme-btn" type="button" onclick="toggleTheme()">☀️ Light</button>
+        <span style="color:var(--muted);font-size:0.88rem;">3 종의 무료 계산기 가동 중</span>
+      </div>
     </header>
     <h1>세무·투자·AI·SaaS 수익 최적화 계산기 허브</h1>
     <p class="subtitle">복잡한 수식 없이 슬라이더만 움직여 순수익과 절감액을 즉시 계산하고 실무용 시트·대시보드 패키지를 활용하세요.</p>
